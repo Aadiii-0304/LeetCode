@@ -2,35 +2,37 @@ class Solution:
     def smallestStringWithSwaps(self, s: str, pairs: list[list[int]]) -> str:
         n = len(s)
         parent = list(range(n))
-        rank = [0] * n
-        def find(x):
-            if parent[x] != x:
-                parent[x] = find(parent[x])
-            return parent[x]
-        def unite(x, y):
-            px, py = find(x), find(y)
-            if px == py:
-                return
-            if rank[px] < rank[py]:
-                px, py = py, px
-            parent[py] = px
-            if rank[px] == rank[py]:
-                rank[px] += 1
+
+        def find(x: int) -> int:
+            while parent[x] != x:
+                parent[x] = parent[parent[x]]
+                x = parent[x]
+            return x
+
+        def unite(a: int, b: int) -> None:
+            ra, rb = find(a), find(b)
+            if ra != rb:
+                parent[ra] = rb
+
         for a, b in pairs:
             unite(a, b)
-        chars = {}
-        indices = {}
+
+        groups: dict[int, list[int]] = defaultdict(list)
         for i in range(n):
-            root = find(i)
-            if root not in chars:
-                chars[root] = []
-                indices[root] = []
-            chars[root].append(s[i])
-            indices[root].append(i)
-        arr = list(s)
-        for root in chars:
-            ch = sorted(chars[root])
-            idx = sorted(indices[root])
-            for i in range(len(ch)):
-                arr[idx[i]] = ch[i]
-        return ''.join(arr)
+            groups[find(i)].append(i)
+
+        res = list(s)
+        for idxs in groups.values():
+            char_count = [0] * 26
+            for idx in idxs:
+                char_count[ord(s[idx]) - 97] += 1
+            idxs.sort()
+            char_idx = 0
+            for c in range(26):
+                ch = chr(97 + c)
+                while char_count[c] > 0:
+                    res[idxs[char_idx]] = ch
+                    char_idx += 1
+                    char_count[c] -= 1
+
+        return "".join(res)
