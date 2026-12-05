@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Aadiii-0304/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aadiii-0304/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Aadiii-0304/LeetCode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aadiii-0304/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
@@ -76,4 +77,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Aadiii-0304/LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aadiii-0304/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aadiii-0304/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
