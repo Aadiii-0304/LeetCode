@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/Aadiii-0304/LeetCode/tree/master/1288-remove-covered-intervals) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aadiii-0304/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Aadiii-0304/LeetCode/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Aadiii-0304/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Aadiii-0304/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Aadiii-0304/LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Sorting
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Aadiii-0304/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Aadiii-0304/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Aadiii-0304/LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Union-Find
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Aadiii-0304/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aadiii-0304/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
 |  |
